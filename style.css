@@ -189,7 +189,6 @@ section {
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 } 
 .people-container {
   display: grid;
