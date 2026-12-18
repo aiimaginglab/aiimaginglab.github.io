@@ -38,6 +38,17 @@
       </div>
     </div>
   </section>
+  <section id="prism" class="collapsible">
+    <div class="flex-row">
+      <img class="research-img" src="media/publications/prism.png" alt="PRISM">
+      <div class="publication">
+        <h3>PRISM: Progressive Initial Noise Optimization on a Spherical Manifold for Training-free Inpainting</h3>
+        <h4>Jiwon Jeong, Sungjoon Choi</h4>
+        <h5>Preprint</h5>
+        <p>Optimizing the initial noise of pretrained text-to-image models enables training-free inpainting with strong structural consistency, but existing approaches require full denoising trajectories at every optimization iteration, making optimization costly. We observe that Jacobian-free noise optimization primarily improves low-frequency structure, which can be captured by early partial-denoising clean estimates. Building on this insight, we propose PRISM, which efficiently optimizes initial noise using intermediate clean estimates, allocating shallow denoising depths to structural alignment and deeper ones to detail refinement. Since updates guided by these estimates can inflate the noise, PRISM suppresses this drift by constraining the noise to a fixed-norm manifold and projecting Adam updates in its own adaptive metric. Across three inpainting benchmarks, PRISM achieves the lowest LPIPS and FID among the evaluated training-free methods while reducing the cost of noise optimization by more than half.</p>
+      </div>
+    </div>
+  </section>
   <section id="motionmamba2" class="collapsible">
     <div class="flex-row">
       <img class="research-img" src="media/publications/motionmamba2.jpg" alt="Motion Mamba 2.0">
