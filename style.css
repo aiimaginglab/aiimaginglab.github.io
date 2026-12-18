@@ -127,6 +127,7 @@ section {
   object-fit: contain;
   flex-shrink: 0;
   display: block;
+  border-radius: 8px;
 }
 .publication {
   display: flex;
