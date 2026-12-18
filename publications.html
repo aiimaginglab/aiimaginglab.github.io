@@ -24,6 +24,20 @@
     <a href="people.html">People</a>
     <a href="contact.html">Contact</a>
   </nav>
+  <section id="scalestate" class="collapsible">
+    <div class="flex-row">
+      <img class="research-img" src="media/publications/scalestate.png" alt="ScaleState">
+      <div class="publication">
+        <h3>From Scan to Scale: Rethinking State-Space Models for Vision</h3>
+        <h4>Yejun Jung, Dongyun Kim, Sungjoon Choi</h4>
+        <h5>
+          Preprint
+          <a href="https://arxiv.org/pdf/2612.03931" target="_blank">Paper</a>
+        </h5>
+        <p>Visual perception integrates local details into progressively broader spatial context, whereas vision state-space models (SSMs) typically propagate information along scan paths over the image plane. Such spatial scanning imposes an arbitrary traversal order and relies on fixed-capacity hidden states to integrate information across regions of different scales. We take a different approach: propagating information through scale rather than along spatial scan paths. We introduce ScaleState, a scan-free selective state-space operator that treats scale as the recurrence axis. ScaleState evolves regional hidden states along a quadtree, where each transition merges four child states into a parent using region-conditioned gates and incorporates a new observation at that scale. Information accumulated at finer scales is carried into coarser states, while the number of state slots increases with the size of the represented region. At each scale, patches read from their corresponding regional states, and the scale-wise readouts are accumulated to update the patch features. This hierarchical recurrence enables information to propagate across the image in logarithmic steps, without spatial scanning. As an attention-free token mixer, ScaleState-B achieves 84.5% Top-1 accuracy on ImageNet-1K (224×224). In SiT-style flow models, replacing attention with ScaleState improves FID<sup>50k</sup> for ImageNet-1K class-conditional generation (256×256) across all three model sizes (S/2, B/2, and L/2) after 400K training iterations. Training ablations evaluate the gate and readout designs, while inference-time interventions demonstrate the importance of spatially aligned regional states and patch-specific readouts for context aggregation.</p>
+      </div>
+    </div>
+  </section>
   <section id="motionmamba2" class="collapsible">
     <div class="flex-row">
       <img class="research-img" src="media/publications/motionmamba2.jpg" alt="Motion Mamba 2.0">
