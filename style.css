@@ -213,8 +213,14 @@ section {
   font-weight: 600;
 }
 .people > h5 {
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
   font-size: 0.9rem;
   font-weight: 400;
+
+  & i { font-size: 0.7rem; }
+  & small { font-size: 0.86rem; }
 }
 .people a {
   margin: 0 2px;
